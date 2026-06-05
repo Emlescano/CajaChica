@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet1" targetNamespace="http://tempuri.org/DataSet1.xsd" xmlns:mstns="http://tempuri.org/DataSet1.xsd" xmlns="http://tempuri.org/DataSet1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="1" FunctionsComponentName="DataTable1" GeneratorFunctionsComponentClassName="DataTable1" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" UserFunctionsComponentName="DataTable1" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="CAJACHICA_UNASConnectionString" IsAppSettingsProperty="true" Modifier="Assembly" Name="CAJACHICA_UNASConnectionString (Web.config)" ParameterPrefix="@" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.CAJACHICA_UNASConnectionString.ConnectionString" Provider="Microsoft.Data.SqlClient" />
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="caja_chica_unasConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="caja_chica_unasConnectionString (Web.config)" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.caja_chica_unasConnectionString.ConnectionString" Provider="Npgsql" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="DataTable1TableAdapter" GeneratorDataComponentClassName="DataTable1TableAdapter" Name="DataTable1" UserDataComponentName="DataTable1TableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="caja_chica_unasConnectionString (Web.config)" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT u.unidadnombre, SUM(c.cajachicamonto) AS monto_rendir, er.estadorendicionnombre, u.unidadsecuenciafuncional
+FROM     cajachica c INNER JOIN
+                  unidad u ON c.unidadcodigo = u.unidadcodigo INNER JOIN
+                  estadorendicion er ON c.estadorendicioncodigo = er.estadorendicioncodigo
+WHERE  (er.estadorendicionnombre = 'RENDIDO')
+GROUP BY u.unidadnombre, er.estadorendicionnombre, u.unidadsecuenciafuncional</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="unidadnombre" DataSetColumn="unidadnombre" />
+              <Mapping SourceColumn="estadorendicionnombre" DataSetColumn="estadorendicionnombre" />
+              <Mapping SourceColumn="unidadsecuenciafuncional" DataSetColumn="unidadsecuenciafuncional" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DataSet1" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSet1">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DataTable1" msprop:Generator_RowClassName="DataTable1Row" msprop:Generator_RowEvHandlerName="DataTable1RowChangeEventHandler" msprop:Generator_RowDeletedName="DataTable1RowDeleted" msprop:Generator_RowDeletingName="DataTable1RowDeleting" msprop:Generator_RowEvArgName="DataTable1RowChangeEvent" msprop:Generator_TablePropName="DataTable1" msprop:Generator_RowChangedName="DataTable1RowChanged" msprop:Generator_UserTableName="DataTable1" msprop:Generator_RowChangingName="DataTable1RowChanging" msprop:Generator_TableClassName="DataTable1DataTable" msprop:Generator_TableVarName="tableDataTable1">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="unidadnombre" msprop:Generator_UserColumnName="unidadnombre" msprop:Generator_ColumnPropNameInTable="unidadnombreColumn" msprop:Generator_ColumnPropNameInRow="unidadnombre" msprop:Generator_ColumnVarNameInTable="columnunidadnombre">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="150" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="monto_rendir" msprop:Generator_UserColumnName="monto_rendir" msprop:Generator_ColumnPropNameInTable="monto_rendirColumn" msprop:Generator_ColumnPropNameInRow="monto_rendir" msprop:Generator_ColumnVarNameInTable="columnmonto_rendir" type="xs:long" minOccurs="0" />
+              <xs:element name="estadorendicionnombre" msprop:Generator_UserColumnName="estadorendicionnombre" msprop:Generator_ColumnPropNameInTable="estadorendicionnombreColumn" msprop:Generator_ColumnPropNameInRow="estadorendicionnombre" msprop:Generator_ColumnVarNameInTable="columnestadorendicionnombre">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="150" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="unidadsecuenciafuncional" msprop:Generator_ColumnPropNameInRow="unidadsecuenciafuncional" msprop:Generator_ColumnPropNameInTable="unidadsecuenciafuncionalColumn" msprop:Generator_ColumnVarNameInTable="columnunidadsecuenciafuncional" msprop:Generator_UserColumnName="unidadsecuenciafuncional" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="6" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

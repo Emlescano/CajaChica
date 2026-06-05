@@ -1,0 +1,16 @@
+d:\documents\visual studio 2010\Projects\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.dll
+d:\documents\visual studio 2010\Projects\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.pdb
+d:\documents\visual studio 2010\Projects\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.xml
+d:\documents\visual studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.Resources.resources
+d:\documents\visual studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.GenerateResource.Cache
+d:\documents\visual studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.dll
+d:\documents\visual studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.xml
+d:\documents\visual studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.pdb
+C:\Users\Emles\Desktop\AbrillNegocios\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.dll
+C:\Users\Emles\Desktop\AbrillNegocios\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.pdb
+C:\Users\Emles\Desktop\AbrillNegocios\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.xml
+C:\Users\Emles\Desktop\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.Resources.resources
+C:\Users\Emles\Desktop\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.GenerateResource.Cache
+C:\Users\Emles\Desktop\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.dll
+C:\Users\Emles\Desktop\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.xml
+C:\Users\Emles\Desktop\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.pdb

@@ -1,0 +1,8 @@
+D:\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.dll
+D:\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.pdb
+D:\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.xml
+D:\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Release\AbrillNegocios.Resources.resources
+D:\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Release\AbrillNegocios.vbproj.GenerateResource.Cache
+D:\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Release\AbrillNegocios.dll
+D:\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Release\AbrillNegocios.xml
+D:\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Release\AbrillNegocios.pdb

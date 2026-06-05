@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<publishData>
+  <publishProfile publishUrl="C:\ftp" deleteExistingFiles="False" ftpAnonymousLogin="False" ftpPassiveMode="True" msdeploySite="" msdeploySiteID="" msdeployRemoteSitePhysicalPath="" msdeployAllowUntrustedCertificate="False" msdeploySkipExtraFilesOnServer="True" msdeployMarkAsApp="False" profileName="Perfil1" publishMethod="FTP" replaceMatchingFiles="True" userName="" savePWD="False" userPWD="" SelectedForPublish="True">
+    <file relUrl="Mantenedores/SubClientes.aspx" publishTime="12/14/2017 23:11:56" />
+    <file relUrl="imgen/logoweb2.jpg" publishTime="11/01/2017 10:08:49" />
+    <file relUrl="Mantenedores/Conductores.aspx" publishTime="12/21/2017 00:27:04" />
+    <file relUrl="Global.asax" publishTime="10/13/2017 11:06:09" />
+    <file relUrl="Site.Master" publishTime="12/14/2017 23:18:54" />
+    <file relUrl="Styles/Site.css" publishTime="12/18/2017 23:08:37" />
+    <file relUrl="imgen/logoweb.png" publishTime="11/01/2017 09:17:21" />
+    <file relUrl="Mantenedores/TipoProveedores.aspx" publishTime="10/19/2017 22:42:27" />
+    <file relUrl="About.aspx" publishTime="11/04/2017 10:44:17" />
+    <file relUrl="Scripts/jquery-1.4.1.js" publishTime="10/13/2017 11:06:09" />
+    <file relUrl="imgen/editar.jpg" publishTime="12/08/2017 16:02:58" />
+    <file relUrl="imgen/eliminar.jpg" publishTime="12/08/2017 16:03:15" />
+    <file relUrl="Mantenedores/Compras.aspx" publishTime="10/17/2017 23:18:23" />
+    <file relUrl="Mantenedores/Vehiculos.aspx" publishTime="12/08/2017 16:16:45" />
+    <file relUrl="Account/Web.config" publishTime="10/13/2017 11:06:09" />
+    <file relUrl="Mantenedores/Productos.aspx" publishTime="12/28/2017 14:49:00" />
+    <file relUrl="Mantenedores/Clientes.aspx" publishTime="12/21/2017 00:27:04" />
+    <file relUrl="Mantenedores/Caja.aspx" publishTime="11/04/2017 11:12:52" />
+    <file relUrl="Account/Login.aspx" publishTime="10/13/2017 11:06:09" />
+    <file relUrl="Scripts/jquery-1.4.1.min.js" publishTime="10/13/2017 11:06:09" />
+    <file relUrl="LOGINUSUARIO.aspx" publishTime="12/08/2017 16:45:53" />
+    <file relUrl="Mantenedores/Personal.aspx" publishTime="12/21/2017 17:45:47" />
+    <file relUrl="Default.aspx" publishTime="10/17/2017 08:57:41" />
+    <file relUrl="Account/ChangePasswordSuccess.aspx" publishTime="10/13/2017 11:06:09" />
+    <file relUrl="Mantenedores/Precios.aspx" publishTime="10/17/2017 23:18:23" />
+    <file relUrl="Mantenedores/Pedido.aspx" publishTime="10/17/2017 23:24:13" />
+    <file relUrl="Mantenedores/Proveedores.aspx" publishTime="12/28/2017 22:02:49" />
+    <file relUrl="Account/Register.aspx" publishTime="10/13/2017 11:06:09" />
+    <file relUrl="imgen/logowebt.png" publishTime="11/04/2017 11:04:36" />
+    <file relUrl="bin/AbrillNegocios.xml" publishTime="12/28/2017 22:04:58" />
+    <file relUrl="Mantenedores/Camales.aspx" publishTime="12/21/2017 00:27:03" />
+    <file relUrl="imgen/LogoA.jpg" publishTime="11/01/2017 10:09:04" />
+    <file relUrl="Account/ChangePassword.aspx" publishTime="10/13/2017 11:06:09" />
+    <file relUrl="Mantenedores/Granja.aspx" publishTime="12/21/2017 00:31:13" />
+    <file relUrl="bin/AbrillNegocios.dll" publishTime="12/28/2017 22:04:58" />
+    <file relUrl="Scripts/Redireciones.js" publishTime="12/05/2017 11:41:29" />
+    <file relUrl="Web.config" publishTime="12/08/2017 18:50:08" />
+    <file relUrl="Mantenedores/Bancosaspx.aspx" publishTime="12/15/2017 19:55:40" />
+    <file relUrl="Mantenedores/Ventas.aspx" publishTime="10/17/2017 23:18:23" />
+    <file relUrl="bin/AbrillNegocios.pdb" publishTime="12/28/2017 22:04:58" />
+    <file relUrl="Scripts/jquery-1.4.1-vsdoc.js" publishTime="10/13/2017 11:06:09" />
+  </publishProfile>
+</publishData>

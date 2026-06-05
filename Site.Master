@@ -1,0 +1,76 @@
+﻿
+<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="Site.master.vb" Inherits="AbrillNegocios.Site" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es">
+<head runat="server">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    
+    <title></title>
+    <link href="~/Styles/Site.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="~/Scripts/Redireciones.js"></script>
+    <script type="text/javascript" src="Scripts/validaciones.js"></script>
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+    
+</head>
+<body>
+    <form runat="server">
+        <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+     <div class="page">
+        <div class="header" style="color: #000000">
+            <div class="title">
+                <h1>
+                    SISTEMA DE CAJA CHICA 
+                </h1>
+            </div>
+            <div class="clear hideSkiplink">
+                <asp:Menu ID="NavigationMenu" runat="server" CssClass="menu" EnableViewState="false" IncludeStyleBlock="false" Orientation="Horizontal">
+                
+                    <Items>
+                        <asp:MenuItem NavigateUrl="~/Default.aspx" Text="PAGINA PRINCIPAL"/>
+                            
+                            <asp:MenuItem Text="MODULOS ADMINISTRATIVOS" Value="MODULOS ADMINISTRATIVOS">
+                                <asp:MenuItem Text="CAJA CHICA" Value="Mantenedores">
+                                    <asp:MenuItem Text="REGISTRO CAJA CHICA" Value="FACULTADES" NavigateUrl="~/Mantenedores/CajaChica.aspx"></asp:MenuItem>
+                                    <asp:MenuItem Text="REPOSICION CAJA CHICA" Value="FACULTADES" NavigateUrl="~/Mantenedores/ReposicionCajaChica.aspx"></asp:MenuItem>
+                                    <asp:MenuItem Text="Reportes" Value="Reportes">
+                                        <asp:MenuItem Text="ESTADO DE CAJA CHICA" NavigateUrl="~/Mantenedores/ReporteCajaChica.aspx"></asp:MenuItem>
+                                        <asp:MenuItem Text="RENDICION DE FONDO DE CAJA CHICA" NavigateUrl="~/Mantenedores/Reporte.aspx"></asp:MenuItem>
+                                        <asp:MenuItem Text="RENDICION DETALLADA FONDO DE CAJA CHICA" NavigateUrl="~/Mantenedores/RedicionDetalladoCajaChica.aspx"></asp:MenuItem>
+                                    </asp:MenuItem>
+                                </asp:MenuItem>
+                                <asp:MenuItem Text="DEVOLUCIONES" Value="Mantenedores">
+                                    <asp:MenuItem Text="REGISTRO DEVOLUCIONES" Value="FACULTADES" NavigateUrl="~/Mantenedores/laptops.aspx"></asp:MenuItem>
+                                    <asp:MenuItem Text="REPORTES" Value="Reportes">
+                                        <asp:MenuItem Text="ESTADO DE CAJA CHICA" NavigateUrl="~/Mantenedores/ReporteCajaChica.aspx"></asp:MenuItem>
+                                        <asp:MenuItem Text="RENDICION DE FONDO DE CAJA CHICA" NavigateUrl="~/Mantenedores/Reporte.aspx"></asp:MenuItem>
+                                        <asp:MenuItem Text="RENDICION DETALLADA FONDO DE CAJA CHICA" NavigateUrl="~/Mantenedores/RedicionDetalladoCajaChica.aspx"></asp:MenuItem>
+                                    </asp:MenuItem>
+                                </asp:MenuItem>
+                                <asp:MenuItem Text="ENCARGO INTERNO" Value="Mantenedores">
+                                    <asp:MenuItem Text="SOLICITUD ENCARGO INTERNO" Value="FACULTADES" NavigateUrl="~/Mantenedores/SolicitudEncargoInterno.aspx"></asp:MenuItem>
+                                    <asp:MenuItem Text="REGISTRO ENCARGO INTERNO" Value="FACULTADES" NavigateUrl="~/Mantenedores/RegistroEncargoInterno.aspx"></asp:MenuItem>
+                                    <asp:MenuItem Text="REPORTES" Value="Reportes">
+                                        <asp:MenuItem Text="ESTADO DE CAJA CHICA" NavigateUrl="~/Mantenedores/ReporteCajaChica.aspx"></asp:MenuItem>
+                                        <asp:MenuItem Text="RENDICION DE FONDO DE CAJA CHICA" NavigateUrl="~/Mantenedores/Reporte.aspx"></asp:MenuItem>
+                                        <asp:MenuItem Text="RENDICION DETALLADA FONDO DE CAJA CHICA" NavigateUrl="~/Mantenedores/RedicionDetalladoCajaChica.aspx"></asp:MenuItem>
+                                    </asp:MenuItem>
+                                </asp:MenuItem>
+                            </asp:MenuItem>
+                        <asp:MenuItem Text="CENTRO DE COSTO" Value="Caja" NavigateUrl="~/Mantenedores/CentroCosto.aspx"></asp:MenuItem>
+                        <asp:MenuItem Text="UNIDADES" Value="Compras" NavigateUrl="~/Mantenedores/Unidades.aspx"></asp:MenuItem>
+                    </Items>
+                </asp:Menu>
+            </div>
+        </div>
+        <div class="main" style="text-align: justify; width: 941px;">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server"/>
+        </div>
+        
+    </div>
+    
+    </form>
+</body>
+</html>

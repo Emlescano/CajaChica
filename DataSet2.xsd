@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet2" targetNamespace="http://tempuri.org/DataSet2.xsd" xmlns:mstns="http://tempuri.org/DataSet2.xsd" xmlns="http://tempuri.org/DataSet2.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="caja_chica_unasConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="caja_chica_unasConnectionString (Web.config)" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.caja_chica_unasConnectionString.ConnectionString" Provider="Npgsql" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="DataTable1TableAdapter" GeneratorDataComponentClassName="DataTable1TableAdapter" Name="DataTable1" UserDataComponentName="DataTable1TableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="caja_chica_unasConnectionString (Web.config)" DbObjectName="" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT cc.cajachicafecha, f.financiamientoclasificador, cc.cajachicarendiciondocumento, cc.cajachicarazonsocial, cc.cajachicaconcepto, SUM(cc.cajachicamonto) AS cajachicamonto
+FROM     cajachica cc INNER JOIN
+                  centrocosto cco ON cc.centrocostocodigo = cco.centrocostocodigo INNER JOIN
+                  financiamiento f ON cc.financiamientocodigo = f.financiamientocodigo
+GROUP BY cc.cajachicafecha, f.financiamientoclasificador, cc.cajachicarendiciondocumento, cc.cajachicarazonsocial, cc.cajachicaconcepto</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="cajachicafecha" DataSetColumn="cajachicafecha" />
+              <Mapping SourceColumn="financiamientoclasificador" DataSetColumn="financiamientoclasificador" />
+              <Mapping SourceColumn="cajachicarendiciondocumento" DataSetColumn="cajachicarendiciondocumento" />
+              <Mapping SourceColumn="cajachicarazonsocial" DataSetColumn="cajachicarazonsocial" />
+              <Mapping SourceColumn="cajachicaconcepto" DataSetColumn="cajachicaconcepto" />
+              <Mapping SourceColumn="cajachicamonto" DataSetColumn="cajachicamonto" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet2" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DataSet2" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSet2">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DataTable1" msprop:Generator_RowClassName="DataTable1Row" msprop:Generator_RowEvHandlerName="DataTable1RowChangeEventHandler" msprop:Generator_RowDeletedName="DataTable1RowDeleted" msprop:Generator_RowDeletingName="DataTable1RowDeleting" msprop:Generator_RowEvArgName="DataTable1RowChangeEvent" msprop:Generator_TablePropName="DataTable1" msprop:Generator_RowChangedName="DataTable1RowChanged" msprop:Generator_UserTableName="DataTable1" msprop:Generator_RowChangingName="DataTable1RowChanging" msprop:Generator_TableClassName="DataTable1DataTable" msprop:Generator_TableVarName="tableDataTable1">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="cajachicafecha" msprop:Generator_UserColumnName="cajachicafecha" msprop:Generator_ColumnPropNameInTable="cajachicafechaColumn" msprop:Generator_ColumnPropNameInRow="cajachicafecha" msprop:Generator_ColumnVarNameInTable="columncajachicafecha" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="financiamientoclasificador" msprop:Generator_UserColumnName="financiamientoclasificador" msprop:Generator_ColumnPropNameInTable="financiamientoclasificadorColumn" msprop:Generator_ColumnPropNameInRow="financiamientoclasificador" msprop:Generator_ColumnVarNameInTable="columnfinanciamientoclasificador" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="30" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="cajachicarendiciondocumento" msprop:Generator_UserColumnName="cajachicarendiciondocumento" msprop:Generator_ColumnPropNameInTable="cajachicarendiciondocumentoColumn" msprop:Generator_ColumnPropNameInRow="cajachicarendiciondocumento" msprop:Generator_ColumnVarNameInTable="columncajachicarendiciondocumento" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="cajachicarazonsocial" msprop:Generator_UserColumnName="cajachicarazonsocial" msprop:Generator_ColumnPropNameInTable="cajachicarazonsocialColumn" msprop:Generator_ColumnPropNameInRow="cajachicarazonsocial" msprop:Generator_ColumnVarNameInTable="columncajachicarazonsocial" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="200" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="cajachicaconcepto" msprop:Generator_UserColumnName="cajachicaconcepto" msprop:Generator_ColumnPropNameInTable="cajachicaconceptoColumn" msprop:Generator_ColumnPropNameInRow="cajachicaconcepto" msprop:Generator_ColumnVarNameInTable="columncajachicaconcepto" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="250" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="cajachicamonto" msprop:Generator_UserColumnName="cajachicamonto" msprop:Generator_ColumnPropNameInTable="cajachicamontoColumn" msprop:Generator_ColumnPropNameInRow="cajachicamonto" msprop:Generator_ColumnVarNameInTable="columncajachicamonto" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

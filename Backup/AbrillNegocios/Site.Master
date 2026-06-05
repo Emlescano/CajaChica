@@ -1,0 +1,100 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="Site.master.vb" Inherits="AbrillNegocios.Site" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es">
+<head runat="server">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    
+    <title></title>
+    <link href="~/Styles/Site.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="~/Scripts/Redireciones.js"></script>
+
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+    
+</head>
+<body>
+    <form runat="server">
+     <div class="page">
+        <div class="header">
+            <div class="title">
+                <h1>
+                    <img  class="logo" src="logowebt.png" alt=" " /> .....BRILL NEGOCIOS AVICOLAS 
+                </h1>
+            </div>
+            <div class="loginDisplay">
+                <asp:LoginView ID="HeadLoginView" runat="server" EnableViewState="false">
+                    <AnonymousTemplate>
+                        [ <a href="~/Account/Login.aspx" ID="HeadLoginStatus" runat="server">Ingresar</a> ]
+                    </AnonymousTemplate>
+                    <LoggedInTemplate>
+                        Bienvenido =>  <span class="bold"><asp:LoginName ID="HeadLoginName" runat="server" /></span>!
+                        [ <asp:LoginStatus ID="HeadLoginStatus" runat="server" LogoutAction="Redirect" LogoutText="Cerrar sesión" LogoutPageUrl="~/"/> ]
+                    </LoggedInTemplate>
+                </asp:LoginView>
+            </div>
+            <div class="clear hideSkiplink">
+                <asp:Menu ID="NavigationMenu" runat="server" CssClass="menu" EnableViewState="false" IncludeStyleBlock="false" Orientation="Horizontal">
+                    <Items>
+                        <asp:MenuItem NavigateUrl="~/Default.aspx" Text="Página principal"/>
+                        <asp:MenuItem Text="Caja" Value="Caja" NavigateUrl="~/Mantenedores/Caja.aspx"></asp:MenuItem>
+                        <asp:MenuItem Text="Compras" Value="Compras" 
+                            NavigateUrl="~/Mantenedores/Compras.aspx"></asp:MenuItem>
+                        <asp:MenuItem Text="Mantenedores" Value="Mantenedores">
+                            <asp:MenuItem Text="Bancos" Value="Bancos" 
+                                NavigateUrl="~/Mantenedores/Bancosaspx.aspx"></asp:MenuItem>
+                            <asp:MenuItem Text="Camales" Value="Camales" 
+                                NavigateUrl="~/Mantenedores/Camales.aspx"></asp:MenuItem>
+                            <asp:MenuItem Text="Clientes" Value="Clientes" 
+                                NavigateUrl="~/Mantenedores/Clientes.aspx"></asp:MenuItem>
+                            <asp:MenuItem Text="Conductores" Value="Conductores"></asp:MenuItem>
+                            <asp:MenuItem Text="Sub Clientes" Value="Sub Clientes" 
+                                NavigateUrl="~/Mantenedores/SubClientes.aspx"></asp:MenuItem>
+                            <asp:MenuItem Text="Granja" Value="Granja" 
+                                NavigateUrl="~/Mantenedores/Granja.aspx"></asp:MenuItem>
+                            <asp:MenuItem Text="Productos" Value="Productos" 
+                                NavigateUrl="~/Mantenedores/Productos.aspx"></asp:MenuItem>
+                            <asp:MenuItem Text="Personal" Value="Personal"></asp:MenuItem>
+                            <asp:MenuItem Text="Proveedores" Value="Proveedores" 
+                                NavigateUrl="~/Mantenedores/Proveedores.aspx"></asp:MenuItem>
+                            <asp:MenuItem Text="Tipo Proveedores" Value="Tipo Proveedores" 
+                                NavigateUrl="~/Mantenedores/TipoProveedores.aspx"></asp:MenuItem>
+                            <asp:MenuItem Text="Vehiculos" Value="Vehiculos" 
+                                NavigateUrl="~/Mantenedores/Vehiculos.aspx"></asp:MenuItem>
+                        </asp:MenuItem>
+                        <asp:MenuItem NavigateUrl="~/About.aspx" Text="Merma" 
+                            Value="Herramientas"/>
+                        <asp:MenuItem Text="Precio" Value="Precio" 
+                            NavigateUrl="~/Mantenedores/Precios.aspx"></asp:MenuItem>
+                        <asp:MenuItem Text="Pedidos" Value="Pedidos" 
+                            NavigateUrl="~/Mantenedores/Pedido.aspx"></asp:MenuItem>
+                        <asp:MenuItem Text="Reportes" Value="Reportes">
+                            <asp:MenuItem Text="Reporte Diario" Value="Reporte Diario"></asp:MenuItem>
+                            <asp:MenuItem Text="Reporte Diario Clientes" Value="Reporte Diario Clientes">
+                            </asp:MenuItem>
+                            <asp:MenuItem Text="Cobranza Movimientos" Value="Cobranza Movimientos">
+                            </asp:MenuItem>
+                            <asp:MenuItem Text="Cobranza Todos" Value="Cobranza Todos"></asp:MenuItem>
+                            <asp:MenuItem Text="E C Clientes" Value="E C Clientes"></asp:MenuItem>
+                            <asp:MenuItem Text="E C Proveedores" Value="E C Proveedores"></asp:MenuItem>
+                            <asp:MenuItem Text="Cobranza del Día" Value="Cobranza del Día"></asp:MenuItem>
+                        </asp:MenuItem>
+                        <asp:MenuItem Text="Ventas" Value="Ventas" 
+                            NavigateUrl="~/Mantenedores/Ventas.aspx"></asp:MenuItem>
+                    </Items>
+                </asp:Menu>
+            </div>
+        </div>
+        <div class="main">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server"/>
+        </div>
+        <div class="clear">
+        </div>
+    </div>
+    <div class="footer">
+        
+    </div>
+    </form>
+</body>
+</html>

@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet4" targetNamespace="http://tempuri.org/DataSet4.xsd" xmlns:mstns="http://tempuri.org/DataSet4.xsd" xmlns="http://tempuri.org/DataSet4.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="cajachicaunasConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="cajachicaunasConnectionString (Web.config)" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.cajachicaunasConnectionString.ConnectionString" Provider="Npgsql" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="unidadTableAdapter" GeneratorDataComponentClassName="unidadTableAdapter" Name="unidad" UserDataComponentName="unidadTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="cajachicaunasConnectionString (Web.config)" DbObjectName="cajachicaunas.&quot;public&quot;.unidad" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT u.unidadmonto
+FROM     unidad u INNER JOIN
+                  centrocosto c ON u.centrocostocodigo = c.centrocostocodigo</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="unidadmonto" DataSetColumn="unidadmonto" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet4" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="DataSet4" msprop:Generator_DataSetName="DataSet4">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="unidad" msprop:Generator_RowEvHandlerName="unidadRowChangeEventHandler" msprop:Generator_RowDeletedName="unidadRowDeleted" msprop:Generator_RowDeletingName="unidadRowDeleting" msprop:Generator_RowEvArgName="unidadRowChangeEvent" msprop:Generator_TablePropName="unidad" msprop:Generator_RowChangedName="unidadRowChanged" msprop:Generator_RowChangingName="unidadRowChanging" msprop:Generator_TableClassName="unidadDataTable" msprop:Generator_RowClassName="unidadRow" msprop:Generator_TableVarName="tableunidad" msprop:Generator_UserTableName="unidad">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="unidadmonto" msprop:Generator_ColumnPropNameInRow="unidadmonto" msprop:Generator_ColumnPropNameInTable="unidadmontoColumn" msprop:Generator_ColumnVarNameInTable="columnunidadmonto" msprop:Generator_UserColumnName="unidadmonto" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

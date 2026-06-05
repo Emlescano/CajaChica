@@ -1,0 +1,739 @@
+D:\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.dll
+D:\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.pdb
+D:\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.xml
+D:\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.Resources.resources
+D:\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.GenerateResource.Cache
+D:\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.dll
+D:\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.xml
+D:\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.pdb
+C:\Users\Emles\Desktop\AbrillNegocios\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.dll
+C:\Users\Emles\Desktop\AbrillNegocios\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.pdb
+C:\Users\Emles\Desktop\AbrillNegocios\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.xml
+C:\Users\Emles\Desktop\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.Resources.resources
+C:\Users\Emles\Desktop\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.GenerateResource.Cache
+C:\Users\Emles\Desktop\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.dll
+C:\Users\Emles\Desktop\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.xml
+C:\Users\Emles\Desktop\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.pdb
+C:\Users\Emles\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.dll
+C:\Users\Emles\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.pdb
+C:\Users\Emles\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.xml
+C:\Users\Emles\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.Resources.resources
+C:\Users\Emles\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.GenerateResource.Cache
+C:\Users\Emles\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.dll
+C:\Users\Emles\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.xml
+C:\Users\Emles\Documents\Visual Studio 2010\Projects\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.pdb
+C:\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.dll
+C:\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.pdb
+C:\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.xml
+C:\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.Resources.resources
+C:\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.GenerateResource.Cache
+C:\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.dll
+C:\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.xml
+C:\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.pdb
+D:\Emilio\Proyectos\Proyectos\Nueva carpeta\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.dll.config
+D:\Emilio\Proyectos\Proyectos\Nueva carpeta\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.dll
+D:\Emilio\Proyectos\Proyectos\Nueva carpeta\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.pdb
+D:\Emilio\Proyectos\Proyectos\Nueva carpeta\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.xml
+D:\Emilio\Proyectos\Proyectos\Nueva carpeta\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.AssemblyReference.cache
+D:\Emilio\Proyectos\Proyectos\Nueva carpeta\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.Resources.resources
+D:\Emilio\Proyectos\Proyectos\Nueva carpeta\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.GenerateResource.cache
+D:\Emilio\Proyectos\Proyectos\Nueva carpeta\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.CoreCompileInputs.cache
+D:\Emilio\Proyectos\Proyectos\Nueva carpeta\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.dll
+D:\Emilio\Proyectos\Proyectos\Nueva carpeta\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.xml
+D:\Emilio\Proyectos\Proyectos\Nueva carpeta\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.pdb
+C:\Users\U\Downloads\AbrillNegocios\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.dll.config
+C:\Users\U\Downloads\AbrillNegocios\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.dll
+C:\Users\U\Downloads\AbrillNegocios\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.pdb
+C:\Users\U\Downloads\AbrillNegocios\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.xml
+C:\Users\U\Downloads\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.AssemblyReference.cache
+C:\Users\U\Downloads\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.Resources.resources
+C:\Users\U\Downloads\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.GenerateResource.cache
+C:\Users\U\Downloads\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.CoreCompileInputs.cache
+C:\Users\U\Downloads\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.dll
+C:\Users\U\Downloads\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.xml
+C:\Users\U\Downloads\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.pdb
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\AbrillNegocios\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.dll.config
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\AbrillNegocios\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.dll
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\AbrillNegocios\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.pdb
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\AbrillNegocios\AbrillNegocios\AbrillNegocios\bin\AbrillNegocios.xml
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.AssemblyReference.cache
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.Resources.resources
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.GenerateResource.cache
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.CoreCompileInputs.cache
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.dll
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.xml
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\AbrillNegocios\AbrillNegocios\AbrillNegocios\obj\Debug\AbrillNegocios.pdb
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.dll.config
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.dll
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.pdb
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.xml
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.AssemblyReference.cache
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.Resources.resources
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.GenerateResource.cache
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.CoreCompileInputs.cache
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.dll
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.xml
+D:\Oficina de Admision\Nueva carpeta (2)\Emilio\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.pdb
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.AssemblyReference.cache
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.Resources.resources
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.GenerateResource.cache
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.CoreCompileInputs.cache
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.dll.config
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.pdb
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.pdb
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\SqlServerTypes\x64\msvcr120.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\SqlServerTypes\x86\msvcr120.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.Common.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.DataVisualization.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.Design.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.WebDesign.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.WebForms.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.SqlServer.Types.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\EnvDTE.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.WinForms.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\stdole.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.Common.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.Common.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.Common.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.Design.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.Design.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.Design.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.WebForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.WebForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.WebForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.WebForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.WebForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.WebForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.WebForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.WebForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNe.D09A5A59.Up2Date
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\BouncyCastle.Cryptography.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\itextsharp.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\BouncyCastle.Cryptography.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\itextsharp.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.Cryptography.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.TimeProvider.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Caching.Abstractions.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Caching.Memory.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Logging.Abstractions.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Options.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Primitives.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Abstractions.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Logging.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Protocols.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Tokens.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Buffers.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Diagnostics.DiagnosticSource.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.IO.Pipelines.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Memory.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Numerics.Vectors.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Security.Cryptography.Pkcs.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Text.Encodings.Web.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Text.Json.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Threading.Channels.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Threading.Tasks.Extensions.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.Cryptography.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.TimeProvider.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.Extensions.Abstractions.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.Internal.Logging.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Caching.Abstractions.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Caching.Memory.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Logging.Abstractions.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Options.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Primitives.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Abstractions.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Logging.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Protocols.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Tokens.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Buffers.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Diagnostics.DiagnosticSource.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.IO.Pipelines.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Memory.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Numerics.Vectors.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Security.Cryptography.Pkcs.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Text.Encodings.Web.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Text.Json.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Threading.Channels.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Threading.Tasks.Extensions.xml
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\cs\Microsoft.Data.SqlClient.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.Data.SqlClient.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.Data.SqlClient.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.Data.SqlClient.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.Data.SqlClient.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.Data.SqlClient.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.Data.SqlClient.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pl\Microsoft.Data.SqlClient.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.Data.SqlClient.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\tr\Microsoft.Data.SqlClient.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Npgsql.dll
+D:\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Npgsql.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\SqlServerTypes\x64\msvcr120.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\SqlServerTypes\x86\msvcr120.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.dll.config
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.pdb
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\AjaxControlToolkit.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\BouncyCastle.Cryptography.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\itextsharp.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.Cryptography.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.TimeProvider.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Caching.Abstractions.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Caching.Memory.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Logging.Abstractions.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Options.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Primitives.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Abstractions.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Logging.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Protocols.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Tokens.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.Common.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.DataVisualization.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.Design.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.WebDesign.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.WebForms.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.SqlServer.Types.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Npgsql.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Buffers.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Diagnostics.DiagnosticSource.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.IO.Pipelines.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Memory.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Numerics.Vectors.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Security.Cryptography.Pkcs.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Text.Encodings.Web.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Text.Json.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Threading.Channels.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Threading.Tasks.Extensions.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\EnvDTE.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.WinForms.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\stdole.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\BouncyCastle.Cryptography.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\itextsharp.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.Cryptography.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.TimeProvider.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.Extensions.Abstractions.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.Internal.Logging.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Caching.Abstractions.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Caching.Memory.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Logging.Abstractions.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Options.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Primitives.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Abstractions.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Logging.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Protocols.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Tokens.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Npgsql.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Buffers.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Diagnostics.DiagnosticSource.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.IO.Pipelines.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Memory.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Numerics.Vectors.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Security.Cryptography.Pkcs.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Text.Encodings.Web.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Text.Json.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Threading.Channels.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Threading.Tasks.Extensions.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\cs\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pl\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\tr\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.AssemblyReference.cache
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.Resources.resources
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.GenerateResource.cache
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.CoreCompileInputs.cache
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNe.D09A5A59.Up2Date
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.dll
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.xml
+D:\EMILIO\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.pdb
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\SqlServerTypes\x64\msvcr120.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\SqlServerTypes\x86\msvcr120.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.dll.config
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.pdb
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\AjaxControlToolkit.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\BouncyCastle.Cryptography.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\itextsharp.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.Cryptography.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.TimeProvider.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Caching.Abstractions.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Caching.Memory.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Logging.Abstractions.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Options.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Primitives.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Abstractions.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Logging.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Protocols.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Tokens.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.Common.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.DataVisualization.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.Design.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.WebDesign.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.WebForms.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.SqlServer.Types.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Npgsql.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Buffers.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Diagnostics.DiagnosticSource.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.IO.Pipelines.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Memory.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Numerics.Vectors.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Security.Cryptography.Pkcs.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Text.Encodings.Web.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Text.Json.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Threading.Channels.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Threading.Tasks.Extensions.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\EnvDTE.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.WinForms.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\stdole.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\BouncyCastle.Cryptography.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\itextsharp.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.Cryptography.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.TimeProvider.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.Extensions.Abstractions.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.Internal.Logging.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Caching.Abstractions.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Caching.Memory.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Logging.Abstractions.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Options.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Primitives.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Abstractions.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Logging.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Protocols.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Tokens.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\Npgsql.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Buffers.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Diagnostics.DiagnosticSource.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.IO.Pipelines.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Memory.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Numerics.Vectors.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Security.Cryptography.Pkcs.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Text.Encodings.Web.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Text.Json.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Threading.Channels.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\System.Threading.Tasks.Extensions.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\cs\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pl\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\tr\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.AssemblyReference.cache
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.Resources.resources
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.GenerateResource.cache
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.CoreCompileInputs.cache
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNe.D09A5A59.Up2Date
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.dll
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.xml
+D:\EMILIO\Nueva carpeta\06-02\Emilio_Admision\Proyectos\Simulacro_Web\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.pdb
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\SqlServerTypes\x64\msvcr120.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\SqlServerTypes\x86\msvcr120.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.dll.config
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.pdb
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\AbrillNegocios.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\AjaxControlToolkit.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\BouncyCastle.Cryptography.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\itextsharp.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.Cryptography.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.TimeProvider.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Caching.Abstractions.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Caching.Memory.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Logging.Abstractions.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Options.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Primitives.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Abstractions.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Logging.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Protocols.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Tokens.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.Common.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.DataVisualization.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.Design.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.WebDesign.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.WebForms.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.SqlServer.Types.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Npgsql.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Buffers.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Diagnostics.DiagnosticSource.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.IO.Pipelines.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Memory.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Numerics.Vectors.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Security.Cryptography.Pkcs.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Text.Encodings.Web.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Text.Json.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Threading.Channels.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Threading.Tasks.Extensions.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\EnvDTE.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.ReportViewer.WinForms.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\stdole.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\BouncyCastle.Cryptography.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\itextsharp.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.Cryptography.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Bcl.TimeProvider.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.Extensions.Abstractions.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Data.SqlClient.Internal.Logging.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Caching.Abstractions.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Caching.Memory.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Logging.Abstractions.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Options.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.Extensions.Primitives.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Abstractions.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Logging.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Protocols.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Microsoft.IdentityModel.Tokens.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\Npgsql.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Buffers.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Diagnostics.DiagnosticSource.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.IO.Pipelines.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Memory.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Numerics.Vectors.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Security.Cryptography.Pkcs.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Text.Encodings.Web.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Text.Json.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Threading.Channels.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\System.Threading.Tasks.Extensions.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\cs\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\pl\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\tr\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\bin\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.AssemblyReference.cache
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.Resources.resources
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.GenerateResource.cache
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.vbproj.CoreCompileInputs.cache
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNe.D09A5A59.Up2Date
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.dll
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.xml
+D:\EMILIO\Emilio\Proyectos\Modulos DGA\SimulacroWeb\AbrillNegocios\obj\Debug\AbrillNegocios.pdb
